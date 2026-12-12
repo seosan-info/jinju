@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>진주 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 진주 생활정보</title>
+<meta name="description" content="진주 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seosan-info.github.io/jinju/guide/bus/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="진주 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 진주 생활정보">
+<meta property="og:description" content="진주 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta property="og:url" content="https://seosan-info.github.io/jinju/guide/bus/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
+main{padding:22px 0 40px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+.nw{white-space:nowrap;overflow-wrap:normal}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
+.card b{display:block;font-size:15px;font-weight:800}
+.card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.card em{font-style:normal;color:var(--gold);font-weight:800}
+footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
+footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
+footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer .fine{font-size:12px;line-height:1.6;margin:0}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "진주 생활정보", "item": "https://seosan-info.github.io/jinju/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/jinju/guide/"}, {"@type": "ListItem", "position": 3, "name": "버스노선표", "item": "https://seosan-info.github.io/jinju/guide/bus/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="../../">← 진주 생활정보 열기</a>
+<p class="site">진주 생활정보</p>
+</div></header>
+<main><div class="wrap">
+<h1>진주 버스노선표 — 시내버스·시외버스 시간표</h1>
+<p class="lead">진주에서 타는 시내버스 노선과 정류장, 시외·고속버스 시간표입니다. 노선·경유지·첫차·막차·요금을 표로 정리했습니다.</p>
+<p class="stamp">자료 기준 2026-12-12 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+<nav class="toc"><b>다른 목록 보기</b><ul><li><a href="../">📋 가이드 전체</a></li><li><a href="../hospital/">🏥 병의원·약국</a></li><li><a href="../mart/">🛒 마트·편의</a></li><li><a href="../sports/">💪 운동·체육</a></li><li><a href="../kids/">🛝 놀이터·키즈</a></li><li><a href="../trip/">🚗 아이 나들이</a></li><li><a href="../event/">🎉 축제·공연</a></li><li><a href="../deal/">🎁 내주변할인</a></li><li><a href="../bus/">🚌 버스노선표</a></li><li><a href="../dong/">🏘️ 동·읍·면별</a></li></ul></nav>
+<h2>시내버스 노선 105개</h2>
+<p class="note">첫차·막차는 기점 출발 기준입니다. 출발 시각은 교통 상황에 따라 달라질 수 있습니다.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>운행 방면</th><th>운행 시각</th></tr></thead><tbody>
+<tr><td class="cell"><span class="nw">1</span></td><td class="cell">1 반성터미널 → 반성터미널 / 1 반성터미널 → 반성터미널 / 1 반성터미널 → 반성터미널 / 1 반성터미널 → 반성터미널 / 1 반성터미널 → 반성터미널 / 1 반성터미널 → 반성터미널 / 1 반성터미널 → 반성터미널 / 1 반성터미널 → 반성터미널 / 1 반성터미널 → 반성터미널 / 1 반성터미널 → 반성터미널 / 1 반성터미널 → 반성터미널</td><td class="cell"><span class="nw">06:20~20:55</span></td></tr>
+<tr><td class="cell"><span class="nw">2</span></td><td class="cell">2 반성터미널 → 반성터미널 / 2 반성터미널 → 반성터미널 / 2 반성터미널 → 반성터미널</td><td class="cell"><span class="nw">06:35~20:35</span></td></tr>
+<tr><td class="cell"><span class="nw">2-1</span></td><td class="cell">2-1 반성터미널 → 반성터미널 / 2-1 반성터미널 → 반성터미널 / 2-1 반성터미널 → 반성터미널 / 2-1 반성터미널 → 반성터미널 / 2-1 반성터미널 → 반성터미널</td><td class="cell"><span class="nw">07:30~19:45</span></td></tr>
+<tr><td class="cell"><span class="nw">3</span></td><td class="cell">3 반성터미널 → 반성터미널 / 3 반성터미널 → 반성터미널 / 3 반성터미널 → 반성터미널 / 3 반성터미널 → 반성터미널 / 3 반성터미널 → 거곡</td><td class="cell"><span class="nw">06:55~21:50</span></td></tr>
+<tr><td class="cell"><span class="nw">3-1</span></td><td class="cell">3-1 반성터미널 → 반성터미널 / 3-1 반성터미널 → 반성터미널 / 3-1 반성터미널 → 반성터미널</td><td class="cell"><span class="nw">06:10~20:50</span></td></tr>
+<tr><td class="cell"><span class="nw">4</span></td><td class="cell">4 반성터미널 → 반성터미널 / 4 반성터미널 → 반성터미널</td><td class="cell"><span class="nw">06:25~20:15</span></td></tr>
+<tr><td class="cell"><span class="nw">5</span></td><td class="cell">5 반성터미널 → 반성터미널 / 5 반성터미널 → 반성터미널 / 5 반성터미널 → 반성터미널 / 5 반성터미널 → 반성터미널 / 5 반성터미널 → 반성터미널</td><td class="cell"><span class="nw">06:15~20:30</span></td></tr>
+<tr><td class="cell"><span class="nw">6</span></td><td class="cell">6 반성터미널 → 반성터미널 / 6 반성터미널 → 반성터미널</td><td class="cell"><span class="nw">07:00~19:25</span></td></tr>
+<tr><td class="cell"><span class="nw">10</span></td><td class="cell">10 공영차고지 → 석교(회차지) / 10 석교(회차지) → 공영차고지 / 10 공영차고지 → 석교(회차지) / 10 석교(회차지) → 공영차고지</td><td class="cell"><span class="nw"></span></td></tr>
+<tr><td class="cell"><span class="nw">20</span></td><td class="cell">20 진주봉원중학교 → 명신고등학교 / 20 명신고등학교 → 진주봉원중학교</td><td class="cell"><span class="nw"></span></td></tr>
+<tr><td class="cell"><span class="nw">30</span></td><td class="cell">30 로컬푸드직매장 → 로컬푸드직매장</td><td class="cell"><span class="nw"></span></td></tr>
+<tr><td class="cell"><span class="nw">30-1</span></td><td class="cell">30-1 로컬푸드직매장 → 로컬푸드직매장</td><td class="cell"><span class="nw"></span></td></tr>
+<tr><td class="cell"><span class="nw">110</span></td><td class="cell">110 공영차고지 → 예상 / 110 예상 → 공영차고지 / 110 공영차고지 → 대초 / 110 대초 → 공영차고지</td><td class="cell"><span class="nw">06:35~22:55</span></td></tr>
+<tr><td class="cell"><span class="nw">111</span></td><td class="cell">111 공영차고지 → 예상 / 111 예상 → 공영차고지 / 111 공영차고지 → 예상 / 111 대초 → 공영차고지</td><td class="cell"><span class="nw">05:45~22:35</span></td></tr>
+<tr><td class="cell"><span class="nw">113</span></td><td class="cell">113 공영차고지 → 진주역(회차) / 113 진주역 → 공영차고지</td><td class="cell"><span class="nw">06:00~22:00</span></td></tr>
+<tr><td class="cell"><span class="nw">120</span></td><td class="cell">120 공영차고지 → 진양호공원 / 120 진양호공원 → 공영차고지</td><td class="cell"><span class="nw">05:30~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">121</span></td><td class="cell">121 진양호차고지/경해여자고등학교 → 봉전종점 / 121 봉전경로회관 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">06:10~20:23</span></td></tr>
+<tr><td class="cell"><span class="nw">122</span></td><td class="cell">122 진양호차고지/경해여자고등학교 → 소곡주차장 / 122 소곡주차장 → 진양호차고지/경해여자고등학교 / 122 진양호차고지/경해여자고등학교 → 소곡주차장 / 122 소곡주차장 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">06:09~21:55</span></td></tr>
+<tr><td class="cell"><span class="nw">123</span></td><td class="cell">123 진양호차고지/경해여자고등학교 → 죽봉 / 123 죽봉 → 진양호차고지/경해여자고등학교 / 123 진양호차고지/경해여자고등학교 → 죽봉 / 123 죽봉 → 진양호차고지/경해여자고등학교 / 123 진양호차고지/경해여자고등학교 → 죽봉 / 123 죽봉 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:50~21:50</span></td></tr>
+<tr><td class="cell"><span class="nw">124</span></td><td class="cell">124 진양호차고지/경해여자고등학교 → 신촌 / 124 신촌 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">06:25~22:20</span></td></tr>
+<tr><td class="cell"><span class="nw">125</span></td><td class="cell">125 진양호차고지/경해여자고등학교 → 진주역(회차) / 125 진주역 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">09:00~22:35</span></td></tr>
+<tr><td class="cell"><span class="nw">126</span></td><td class="cell">126 공영차고지 → 신풍종점 / 126 신풍종점 → 공영차고지</td><td class="cell"><span class="nw">06:30~17:40</span></td></tr>
+<tr><td class="cell"><span class="nw">130</span></td><td class="cell">130 사대부설중고등학교 → 덕산아파트/대아중고등학교 / 130 덕산아파트/대아중고등학교 → 공영차고지 / 130 공영차고지 → 덕산아파트/대아중고등학교 / 130 덕산아파트/대아중고등학교 → 공영차고지 / 130 공영차고지 → 덕산아파트/대아중고등학교 / 130 덕산아파트/대아중고등학교 → 공영차고지</td><td class="cell"><span class="nw">05:33~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">131</span></td><td class="cell">131 진양호차고지/경해여자고등학교 → 봉전종점 / 131 봉전경로회관 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:20~21:25</span></td></tr>
+<tr><td class="cell"><span class="nw">132</span></td><td class="cell">132 진양호차고지/경해여자고등학교 → 소곡 / 132 소곡 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">07:15~21:12</span></td></tr>
+<tr><td class="cell"><span class="nw">134</span></td><td class="cell">134 공영차고지 → 진주봉원중학교 / 134 진주봉원중학교 → 공영차고지</td><td class="cell"><span class="nw">05:40~22:35</span></td></tr>
+<tr><td class="cell"><span class="nw">140</span></td><td class="cell">140 대초 → 외율종점 / 140 외율종점 → 예상 / 140 예상 → 외율종점 / 140 외율종점 → 예상 / 140 공영차고지 → 외율종점 / 140 외율종점 → 예상 / 140 예상 → 외율종점 / 140 외율종점 → 대초 / 140 예상 → 내율 / 140 내율 → 예상</td><td class="cell"><span class="nw">05:50~22:05</span></td></tr>
+<tr><td class="cell"><span class="nw">140-1</span></td><td class="cell">140-1 심대 → 내율 / 140-1 내율 → 함촌경로당 / 140-1 심대 → 외율종점 / 140-1 외율종점 → 함촌경로당 / 140-1 내율 → 함촌경로당</td><td class="cell"><span class="nw">06:05~21:05</span></td></tr>
+<tr><td class="cell"><span class="nw">141</span></td><td class="cell">141 공영차고지 → 장흥 / 141 장흥 → 공영차고지</td><td class="cell"><span class="nw">05:27~18:50</span></td></tr>
+<tr><td class="cell"><span class="nw">142</span></td><td class="cell">142 신기 → 공영차고지 / 142 공영차고지 → 신기 / 142 신기 → 공영차고지 / 142 공영차고지 → 신기 / 142 신기 → 공영차고지 / 142 공영차고지 → 신기 / 142 공영차고지 → 신기 / 142 신기 → 공영차고지 / 142 공영차고지 → 신기 / 142 신기 → 공영차고지</td><td class="cell"><span class="nw">05:55~21:40</span></td></tr>
+<tr><td class="cell"><span class="nw">143</span></td><td class="cell">143 공영차고지 → 신풍종점 / 143 신풍종점 → 공영차고지</td><td class="cell"><span class="nw">11:05~20:10</span></td></tr>
+<tr><td class="cell"><span class="nw">144</span></td><td class="cell">144 공영차고지 → 비실종점 / 144 비실종점 → 공영차고지</td><td class="cell"><span class="nw">08:00~16:35</span></td></tr>
+<tr><td class="cell"><span class="nw">145</span></td><td class="cell">145 공영차고지 → 대평면사무소 / 145 대평면사무소 → 공영차고지</td><td class="cell"><span class="nw">06:05~21:05</span></td></tr>
+<tr><td class="cell"><span class="nw">146</span></td><td class="cell">146 공영차고지 → 내팔미 / 146 내팔미 → 공영차고지</td><td class="cell"><span class="nw">06:00~10:40</span></td></tr>
+<tr><td class="cell"><span class="nw">150</span></td><td class="cell">150 공영차고지 → 로컬푸드직매장 / 150 로컬푸드직매장 → 공영차고지</td><td class="cell"><span class="nw">05:30~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">150-1</span></td><td class="cell">150-1 공영차고지 → 로컬푸드직매장 / 150-1 로컬푸드직매장 → 공영차고지</td><td class="cell"><span class="nw">05:40~20:45</span></td></tr>
+<tr><td class="cell"><span class="nw">150-2</span></td><td class="cell">150-2 공영차고지 → 로컬푸드직매장 / 150-2 로컬푸드직매장 → 공영차고지</td><td class="cell"><span class="nw">07:00~22:35</span></td></tr>
+<tr><td class="cell"><span class="nw">151</span></td><td class="cell">151 공영차고지 → 명신고등학교</td><td class="cell"><span class="nw">05:30~21:50</span></td></tr>
+<tr><td class="cell"><span class="nw">151-1</span></td><td class="cell">151-1 명신고등학교 → 공영차고지 / 151-1 명신고등학교 → 공영차고지</td><td class="cell"><span class="nw">06:20~22:45</span></td></tr>
+<tr><td class="cell"><span class="nw">152</span></td><td class="cell">152 공영차고지 → 로컬푸드직매장 / 152 로컬푸드직매장 → 공영차고지</td><td class="cell"><span class="nw">07:10~20:25</span></td></tr>
+<tr><td class="cell"><span class="nw">160</span></td><td class="cell">160 대초 → 석교(회차지) / 160 석교(회차지) → 예상 / 160 예상 → 석교(회차지) / 160 석교(회차지) → 대초 / 160 예상 → 석교(회차지) / 160 석교(회차지) → 예상 / 160 예상 → 석교(회차지) / 160 석교(회차지) → 공영차고지</td><td class="cell"><span class="nw">05:50~22:47</span></td></tr>
+<tr><td class="cell"><span class="nw">161</span></td><td class="cell">161 공영차고지 → 공군교육사령부후문 / 161 공군교육사령부후문 → 공영차고지</td><td class="cell"><span class="nw">06:05~22:00</span></td></tr>
+<tr><td class="cell"><span class="nw">170</span></td><td class="cell">170 공영차고지 → 진주교도소 / 170 진주교도소 → 공영차고지</td><td class="cell"><span class="nw">13:40~20:45</span></td></tr>
+<tr><td class="cell"><span class="nw">171</span></td><td class="cell">171 공영차고지 → 추계 / 171 추계 → 공영차고지</td><td class="cell"><span class="nw">05:45~18:45</span></td></tr>
+<tr><td class="cell"><span class="nw">200</span></td><td class="cell">200 진양호차고지/경해여자고등학교 → 속사종점 / 200 속사종점 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:30~22:40</span></td></tr>
+<tr><td class="cell"><span class="nw">200-1</span></td><td class="cell">200-1 진양호차고지/경해여자고등학교 → 공군교육사령부제1정문 / 200-1 공군교육사령부제1정문 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:45~22:30</span></td></tr>
+<tr><td class="cell"><span class="nw">210</span></td><td class="cell">210 공영차고지 → 진양호공원 / 210 진양호공원 → 공영차고지</td><td class="cell"><span class="nw">05:33~22:30</span></td></tr>
+<tr><td class="cell"><span class="nw">240</span></td><td class="cell">240 진양호차고지/경해여자고등학교 → 대평면사무소 / 240 대평면사무소 → 진양호차고지/경해여자고등학교 / 240 진양호차고지/경해여자고등학교 → 대평면사무소 / 240 대평면사무소 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">07:00~22:30</span></td></tr>
+<tr><td class="cell"><span class="nw">241</span></td><td class="cell">241 진양호차고지/경해여자고등학교 → 신촌 / 241 신촌 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">08:35~16:10</span></td></tr>
+<tr><td class="cell"><span class="nw">250</span></td><td class="cell">250 진양호공원 → 로컬푸드직매장 / 250 로컬푸드직매장 → 진양호공원 / 250 진양호공원 → 로컬푸드직매장 / 250 로컬푸드직매장 → 진양호공원</td><td class="cell"><span class="nw">05:47~23:10</span></td></tr>
+<tr><td class="cell"><span class="nw">251</span></td><td class="cell">251 진양호차고지/경해여자고등학교 → 로컬푸드직매장 / 251 로컬푸드직매장 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:00~23:15</span></td></tr>
+<tr><td class="cell"><span class="nw">252</span></td><td class="cell">252 상촌 → 중촌 / 252 중촌 → 상촌</td><td class="cell"><span class="nw">06:30~21:45</span></td></tr>
+<tr><td class="cell"><span class="nw">253</span></td><td class="cell">253 공영차고지 → 농산물도매시장/산업인력공단 / 253 경남서부청사/보건소 → 공영차고지</td><td class="cell"><span class="nw">05:50~22:10</span></td></tr>
+<tr><td class="cell"><span class="nw">260</span></td><td class="cell">260 진양호차고지/경해여자고등학교 → 한국국제대 / 260 한국국제대 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:25~22:15</span></td></tr>
+<tr><td class="cell"><span class="nw">261</span></td><td class="cell">261 진양호차고지/경해여자고등학교 → 속사종점 / 261 속사종점 → 진양호차고지/경해여자고등학교 / 261 진양호차고지/경해여자고등학교 → 속사종점 / 261 속사종점 → 진양호차고지/경해여자고등학교 / 261 진양호차고지/경해여자고등학교 → 속사종점 / 261 속사종점 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:48~22:05</span></td></tr>
+<tr><td class="cell"><span class="nw">270</span></td><td class="cell">270 판문동차고지 → 진주교도소 / 270 진주교도소 → 판문동차고지</td><td class="cell"><span class="nw">06:15~21:30</span></td></tr>
+<tr><td class="cell"><span class="nw">271</span></td><td class="cell">271 진양호차고지/경해여자고등학교 → 진주교도소 / 271 진주교도소 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:25~22:25</span></td></tr>
+<tr><td class="cell"><span class="nw">272</span></td><td class="cell">272 진양호차고지/경해여자고등학교 → 냉정종점 / 272 냉정종점 → 진양호차고지/경해여자고등학교 / 272 진양호차고지/경해여자고등학교 → 냉정종점 / 272 냉정종점 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:30~22:35</span></td></tr>
+<tr><td class="cell"><span class="nw">280</span></td><td class="cell">280 진양호차고지/경해여자고등학교 → 한국국제대 / 280 한국국제대 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:20~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">281</span></td><td class="cell">281 진양호차고지/경해여자고등학교 → 이반성교차로 / 281 대천 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:40~22:45</span></td></tr>
+<tr><td class="cell"><span class="nw">290</span></td><td class="cell">290 진양호차고지/경해여자고등학교 → 진주노인요양병원 / 290 진주노인요양병원 → 진양호차고지/경해여자고등학교 / 290 진양호차고지/경해여자고등학교 → 진주노인요양병원 / 290 진주노인요양병원 → 진양호차고지/경해여자고등학교 / 290 진양호차고지/경해여자고등학교 → 진주노인요양병원 / 290 진주노인요양병원 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:30~23:10</span></td></tr>
+<tr><td class="cell"><span class="nw">292</span></td><td class="cell">292 진양호차고지/경해여자고등학교 → 금곡종점 / 292 금곡종점 → 진양호차고지/경해여자고등학교 / 292 진양호차고지/경해여자고등학교 → 금곡종점 / 292 금곡종점 → 진양호차고지/경해여자고등학교 / 292 진양호차고지/경해여자고등학교 → 금곡종점 / 292 금곡종점 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:45~22:25</span></td></tr>
+<tr><td class="cell"><span class="nw">293</span></td><td class="cell">293 진양호차고지/경해여자고등학교 → 덕계 / 293 덕계 → 진양호차고지/경해여자고등학교 / 293 진양호차고지/경해여자고등학교 → 금곡종점 / 293 금곡종점 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">06:40~21:50</span></td></tr>
+<tr><td class="cell"><span class="nw">294</span></td><td class="cell">294 진양호차고지/경해여자고등학교 → 덕계 / 294 덕계 → 진양호차고지/경해여자고등학교 / 294 진양호차고지/경해여자고등학교 → 덕계 / 294 덕계 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:15~22:05</span></td></tr>
+<tr><td class="cell"><span class="nw">295</span></td><td class="cell">295 진양호차고지/경해여자고등학교 → 송정회관 / 295 송정회관 → 진양호차고지/경해여자고등학교 / 295 진양호차고지/경해여자고등학교 → 송정회관 / 295 송정회관 → 진양호차고지/경해여자고등학교 / 295 진양호차고지/경해여자고등학교 → 송정회관 / 295 송정회관 → 진양호차고지/경해여자고등학교 / 295 진양호차고지/경해여자고등학교 → 송정회관 / 295 송정회관 → 진양호차고지/경해여자고등학교 / 295 진양호차고지/경해여자고등학교 → 송정회관 / 295 송정회관 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:35~21:20</span></td></tr>
+<tr><td class="cell"><span class="nw">300</span></td><td class="cell">300 판문동차고지 → 덕산아파트/대아중고등학교 / 300 판문동차고지 → 판문동차고지</td><td class="cell"><span class="nw">05:40~22:10</span></td></tr>
+<tr><td class="cell"><span class="nw">300-1</span></td><td class="cell">300-1 판문동차고지 → 판문동차고지</td><td class="cell"><span class="nw">06:10~20:35</span></td></tr>
+<tr><td class="cell"><span class="nw">301</span></td><td class="cell">301 판문동차고지 → 덕산아파트/대아중고등학교 / 301 판문동차고지 → 판문동차고지 / 301 판문동차고지 → 트레젠웰가/롯데몰</td><td class="cell"><span class="nw">06:00~22:30</span></td></tr>
+<tr><td class="cell"><span class="nw">301-1</span></td><td class="cell">301-1 판문동차고지 → 덕산아파트/대아중고등학교 / 301-1 판문동차고지 → 판문동차고지</td><td class="cell"><span class="nw">07:05~21:35</span></td></tr>
+<tr><td class="cell"><span class="nw">340</span></td><td class="cell">340 판문동차고지 → 대우경로당 / 340 대우 → 판문동차고지</td><td class="cell"><span class="nw">06:25~18:45</span></td></tr>
+<tr><td class="cell"><span class="nw">341</span></td><td class="cell">341 판문동차고지 → 자매 / 341 자매회관 → 판문동차고지</td><td class="cell"><span class="nw">07:15~20:40</span></td></tr>
+<tr><td class="cell"><span class="nw">342</span></td><td class="cell">342 수곡면사무소 → 판문동차고지 / 342 판문동차고지 → 백곡 / 342 백곡 → 판문동차고지</td><td class="cell"><span class="nw">06:45~21:30</span></td></tr>
+<tr><td class="cell"><span class="nw">343</span></td><td class="cell">343 판문동차고지 → 대평면사무소 / 343 대평면사무소 → 판문동차고지 / 343 판문동차고지 → 대평면사무소 / 343 대평면사무소 → 판문동차고지</td><td class="cell"><span class="nw">06:40~19:00</span></td></tr>
+<tr><td class="cell"><span class="nw">344</span></td><td class="cell">344 가호입구 → 서진주IC주차장 / 344 판문동차고지 → 가호입구 / 344 가호입구 → 판문동차고지 / 344 판문동차고지 → 가호입구 / 344 가호입구 → 판문동차고지 / 344 판문동차고지 → 가호입구 / 344 가호입구 → 판문동차고지 / 344 판문동차고지 → 가호입구 / 344 가호입구 → 판문동차고지 / 344 판문동차고지 → 가호입구 / 344 가호입구 → 판문동차고지</td><td class="cell"><span class="nw">09:30~19:40</span></td></tr>
+<tr><td class="cell"><span class="nw">350</span></td><td class="cell">350 공영차고지 → 농산물도매시장/산업인력공단 / 350 농산물도매시장/산업인력공단 → 사대부설중고등학교 / 350 공영차고지 → 농산물도매시장/산업인력공단 / 350 농산물도매시장/산업인력공단 → 공영차고지</td><td class="cell"><span class="nw">05:50~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">351</span></td><td class="cell">351 공영차고지 → 농산물도매시장/산업인력공단 / 351 농산물도매시장/산업인력공단 → 사대부설중고등학교 / 351 공영차고지 → 농산물도매시장/산업인력공단 / 351 농산물도매시장/산업인력공단 → 공영차고지</td><td class="cell"><span class="nw">05:30~22:35</span></td></tr>
+<tr><td class="cell"><span class="nw">352</span></td><td class="cell">352 사대부설중고등학교 → 농산물도매시장/산업인력공단 / 352 경남서부청사/보건소 → 공영차고지 / 352 공영차고지 → 농산물도매시장/산업인력공단 / 352 경남서부청사/보건소 → 사대부설중고등학교 / 352 공영차고지 → 농산물도매시장/산업인력공단 / 352 경남서부청사/보건소 → 공영차고지</td><td class="cell"><span class="nw">05:50~22:10</span></td></tr>
+<tr><td class="cell"><span class="nw">353</span></td><td class="cell">353 판문동차고지 → 송백 / 353 송백 → 판문동차고지</td><td class="cell"><span class="nw">06:10~20:50</span></td></tr>
+<tr><td class="cell"><span class="nw">360</span></td><td class="cell">360 판문동차고지 → 관방마을회관 / 360 관방 → 판문동차고지</td><td class="cell"><span class="nw">05:45~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">361</span></td><td class="cell">361 판문동차고지 → 공군교육사령부후문 / 361 공군교육사령부후문 → 판문동차고지</td><td class="cell"><span class="nw">05:45~22:00</span></td></tr>
+<tr><td class="cell"><span class="nw">362</span></td><td class="cell">362 판문동차고지 → 덕의 / 362 덕의 → 판문동차고지</td><td class="cell"><span class="nw">06:00~22:25</span></td></tr>
+<tr><td class="cell"><span class="nw">363</span></td><td class="cell">363 판문동차고지 → 관방마을회관 / 363 관방마을 → 판문동차고지</td><td class="cell"><span class="nw">05:35~22:05</span></td></tr>
+<tr><td class="cell"><span class="nw">370</span></td><td class="cell">370 판문동차고지 → 절골 / 370 절골 → 판문동차고지</td><td class="cell"><span class="nw">06:00~21:30</span></td></tr>
+<tr><td class="cell"><span class="nw">371</span></td><td class="cell">371 판문동차고지 → 유동회관 / 371 유동회관 → 판문동차고지</td><td class="cell"><span class="nw">07:00~16:50</span></td></tr>
+<tr><td class="cell"><span class="nw">372</span></td><td class="cell">372 판문동차고지 → 덕곡 / 372 덕곡 → 판문동차고지</td><td class="cell"><span class="nw">09:40~21:45</span></td></tr>
+<tr><td class="cell"><span class="nw">373</span></td><td class="cell">373 판문동차고지 → 한실 / 373 한실 → 판문동차고지 / 373 판문동차고지 → 한실 / 373 한실 → 판문동차고지</td><td class="cell"><span class="nw">05:25~21:40</span></td></tr>
+<tr><td class="cell"><span class="nw">374</span></td><td class="cell">374 판문동차고지 → 미천면사무소 / 374 미천면사무소 → 판문동차고지</td><td class="cell"><span class="nw">10:20~19:25</span></td></tr>
+<tr><td class="cell"><span class="nw">375</span></td><td class="cell">375 판문동차고지 → 상미 / 375 상미 → 판문동차고지 / 375 판문동차고지 → 상미 / 375 상미 → 판문동차고지</td><td class="cell"><span class="nw">05:35~20:40</span></td></tr>
+<tr><td class="cell"><span class="nw">376</span></td><td class="cell">376 판문동차고지 → 사대 / 376 사대 → 판문동차고지 / 376 판문동차고지 → 송계 / 376 송계 → 판문동차고지 / 376 판문동차고지 → 추계 / 376 추계 → 판문동차고지</td><td class="cell"><span class="nw">05:40~21:20</span></td></tr>
+<tr><td class="cell"><span class="nw">377</span></td><td class="cell">377 판문동차고지 → 응석사 / 377 응석사 → 판문동차고지</td><td class="cell"><span class="nw">06:00~20:40</span></td></tr>
+<tr><td class="cell"><span class="nw">380</span></td><td class="cell">380 판문동차고지 → 검정사거리 / 380 판문동차고지 → 경상남도수목원주차장 / 380 경상남도수목원주차장 → 판문동차고지</td><td class="cell"><span class="nw">05:15~21:55</span></td></tr>
+<tr><td class="cell"><span class="nw">381</span></td><td class="cell">381 판문동차고지 → 경상남도수목원주차장 / 381 경상남도수목원주차장 → 판문동차고지</td><td class="cell"><span class="nw">06:15~20:05</span></td></tr>
+<tr><td class="cell"><span class="nw">390</span></td><td class="cell">390 진양호차고지/경해여자고등학교 → 금곡종점 / 390 금곡종점 → 진양호차고지/경해여자고등학교 / 390 진양호차고지/경해여자고등학교 → 금곡종점 / 390 금곡종점 → 진양호차고지/경해여자고등학교 / 390 진양호차고지/경해여자고등학교 → 금곡종점 / 390 금곡종점 → 진양호차고지/경해여자고등학교 / 390 진양호차고지/경해여자고등학교 → 석계 / 390 금곡사거리 → 진양호차고지/경해여자고등학교</td><td class="cell"><span class="nw">05:25~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">391</span></td><td class="cell">391 진양호차고지/경해여자고등학교 → 금곡종점</td><td class="cell"><span class="nw">07:50</span></td></tr>
+<tr><td class="cell"><span class="nw">420</span></td><td class="cell">420 공영차고지 → 삼계경로당 / 420 삼계경로당 → 공영차고지</td><td class="cell"><span class="nw">05:50~21:50</span></td></tr>
+<tr><td class="cell"><span class="nw">470</span></td><td class="cell">470 공영차고지 → 원동삼거리 / 470 원동삼거리 → 공영차고지</td><td class="cell"><span class="nw">06:10~22:10</span></td></tr>
+<tr><td class="cell"><span class="nw">471</span></td><td class="cell">471 공영차고지 → 원동삼거리 / 471 원동삼거리 → 공영차고지</td><td class="cell"><span class="nw">06:15~21:45</span></td></tr>
+<tr><td class="cell"><span class="nw">550</span></td><td class="cell">550 농산물도매시장/산업인력공단 → 농산물도매시장/산업인력공단</td><td class="cell"><span class="nw">06:00~20:10</span></td></tr>
+<tr><td class="cell"><span class="nw">551</span></td><td class="cell">551 농산물도매시장/산업인력공단 → 농산물도매시장/산업인력공단</td><td class="cell"><span class="nw">06:30~20:30</span></td></tr>
+<tr><td class="cell"><span class="nw">730</span></td><td class="cell">730 판문동차고지 → 원동삼거리 / 730 원동삼거리 → 판문동차고지</td><td class="cell"><span class="nw">05:50~18:10</span></td></tr>
+<tr><td class="cell"><span class="nw">731</span></td><td class="cell">731 판문동차고지 → 상촌 / 731 상촌 → 판문동차고지</td><td class="cell"><span class="nw">07:30~20:25</span></td></tr>
+<tr><td class="cell"><span class="nw">901</span></td><td class="cell">901 진주시외터미널(기점) → 삼천포시외버스터미널 / 901 삼천포터미널(기점) → 진주시외버스터미널</td><td class="cell"><span class="nw">06:00~22:30</span></td></tr>
+<tr><td class="cell"><span class="nw">902</span></td><td class="cell">902 진주시외터미널(기점) → 삼천포시외버스터미널 / 902 삼천포터미널(기점) → 진주시외버스터미널</td><td class="cell"><span class="nw">05:30~18:50</span></td></tr>
+<tr><td class="cell"><span class="nw">903</span></td><td class="cell">903 진주시외터미널(기점) → 삼천포시외버스터미널 / 903 삼천포터미널(기점) → 진주시외버스터미널</td><td class="cell"><span class="nw">07:15~18:25</span></td></tr>
+<tr><td class="cell"><span class="nw">904</span></td><td class="cell">904 진주시외터미널(기점) → 우주항공청 / 904 우주항공청 → 진주시외버스터미널</td><td class="cell"><span class="nw">07:10~17:40</span></td></tr>
+</tbody></table></div>
+<h2>진주고속버스터미널 출발 시외·고속버스 11개 노선</h2>
+<p class="note">서울경부(강남)·동서울·성남·용인·수원·인천·동대구·서대구·광주 방면 고속버스가 이 터미널에서 출발합니다. 시외터미널과 약 1km 떨어져 있으니 승차권의 출발지를 확인하세요.</p>
+<p class="desc">진주고속버스터미널 — 진주시 동진로 16 (장대동 96-1) · 1688-0091</p>
+<p class="meta">고속 11</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>행선지</th><th>요금</th><th>소요</th><th>출발 시각</th><th>편수</th><th>비고</th></tr></thead><tbody>
+<tr><td class="cell"><span class="nw">서울경부(강남)</span></td><td class="cell">37,600~56,200원</td><td class="cell">약 3시간 45분</td><td class="cell"><span class="nw">04:40 (우등 37,600원)</span> · <span class="nw">05:00 (우등 37,600원)</span> · <span class="nw">05:30 (우등 37,600원)</span> · <span class="nw">06:00 (프리미엄 46,900원)</span> · <span class="nw">06:30 (우등 37,600원)</span> · <span class="nw">07:00 (우등 37,600원)</span> · <span class="nw">07:40 (프리미엄 46,900원)</span> · <span class="nw">08:10 (우등 37,600원)</span> · <span class="nw">08:40 (우등 37,600원)</span> · <span class="nw">09:10 (우등 37,600원)</span> · <span class="nw">09:40 (프리미엄 46,900원)</span> · <span class="nw">10:20 (우등 37,600원)</span> · <span class="nw">10:50 (우등 37,600원)</span> · <span class="nw">11:20 (프리미엄 46,900원)</span> · <span class="nw">11:50 (우등 37,600원)</span> · <span class="nw">12:20 (우등 37,600원)</span> · <span class="nw">13:00 (우등 37,600원)</span> · <span class="nw">13:30 (프리미엄 46,900원)</span> · <span class="nw">14:00 (우등 37,600원)</span> · <span class="nw">14:30 (우등 37,600원)</span> · <span class="nw">15:00 (프리미엄 46,900원)</span> · <span class="nw">15:40 (우등 37,600원)</span> · <span class="nw">16:10 (우등 37,600원)</span> · <span class="nw">16:40 (프리미엄 46,900원)</span> · <span class="nw">17:10 (우등 37,600원)</span> · <span class="nw">17:40 (우등 37,600원)</span> · <span class="nw">18:20 (프리미엄 46,900원)</span> · <span class="nw">18:50 (우등 37,600원)</span> · <span class="nw">19:20 (우등 37,600원)</span> · <span class="nw">19:50 (우등 37,600원)</span> · <span class="nw">20:20 (프리미엄 46,900원)</span> · <span class="nw">21:00 (우등 37,600원)</span> · <span class="nw">22:00 (심야우등 45,100원)</span> · <span class="nw">23:00 (심야프리미엄 56,200원)</span> · <span class="nw">24:00 (심야우등 45,100원)</span></td><td class="cell"><span class="nw">35회</span></td><td class="cell">진주고속버스터미널 출발 · 약 3시간 45분 · 35회 · 등급별 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">동서울</span></td><td class="cell">39,100~48,300원</td><td class="cell">약 3시간 55분</td><td class="cell"><span class="nw">07:10 (프리미엄 48,300원)</span> · <span class="nw">10:00 (우등 39,100원)</span> · <span class="nw">14:00 (우등 39,100원)</span> · <span class="nw">19:00 (우등 39,100원)</span></td><td class="cell"><span class="nw">4회</span></td><td class="cell">진주고속버스터미널 출발 · 4회 · 약 3시간 55분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">성남</span></td><td class="cell">36,900원</td><td class="cell">약 3시간 40분</td><td class="cell"><span class="nw">07:30 (우등 36,900원)</span> · <span class="nw">13:00 (우등 36,900원)</span> · <span class="nw">15:30 (우등 36,900원)</span> · <span class="nw">18:30 (우등 36,900원)</span></td><td class="cell"><span class="nw">4회</span></td><td class="cell">진주고속버스터미널 출발 · 4회 · 약 3시간 40분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">용인</span></td><td class="cell">32,400원</td><td class="cell">약 3시간 20분</td><td class="cell"><span class="nw">07:10 (우등 32,400원)</span> · <span class="nw">09:00 (우등 32,400원)</span> · <span class="nw">13:05 (우등 32,400원)</span> · <span class="nw">18:40 (우등 32,400원)</span></td><td class="cell"><span class="nw">4회</span></td><td class="cell">진주고속버스터미널 출발 · 4회 · 약 3시간 20분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">용인기흥</span></td><td class="cell">34,700원</td><td class="cell">약 3시간 40분</td><td class="cell"><span class="nw">07:10 (우등 34,700원)</span> · <span class="nw">09:00 (우등 34,700원)</span> · <span class="nw">13:05 (우등 34,700원)</span> · <span class="nw">18:40 (우등 34,700원)</span></td><td class="cell"><span class="nw">4회</span></td><td class="cell">진주고속버스터미널 출발 · 4회 · 약 3시간 40분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">수원</span></td><td class="cell">33,900~41,800원</td><td class="cell">약 3시간 45분</td><td class="cell"><span class="nw">06:40 (우등 33,900원)</span> · <span class="nw">09:10 (우등 33,900원)</span> · <span class="nw">11:40 (프리미엄 41,800원)</span> · <span class="nw">14:10 (우등 33,900원)</span> · <span class="nw">16:40 (우등 33,900원)</span> · <span class="nw">19:20 (프리미엄 41,800원)</span></td><td class="cell"><span class="nw">6회</span></td><td class="cell">진주고속버스터미널 출발 · 6회 · 약 3시간 45분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">인천</span></td><td class="cell">39,700원</td><td class="cell">약 3시간 55분</td><td class="cell"><span class="nw">07:00 (우등 39,700원)</span> · <span class="nw">11:00 (우등 39,700원)</span> · <span class="nw">14:10 (우등 39,700원)</span> · <span class="nw">18:00 (우등 39,700원)</span></td><td class="cell"><span class="nw">4회</span></td><td class="cell">진주고속버스터미널 출발 · 4회 · 약 3시간 55분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">동대구</span></td><td class="cell">11,600~17,000원</td><td class="cell">약 2시간 10분</td><td class="cell"><span class="nw">07:10 (고속 11,600원)</span> · <span class="nw">08:30 (우등 17,000원)</span> · <span class="nw">09:30 (우등 17,000원)</span> · <span class="nw">10:30 (우등 17,000원)</span> · <span class="nw">12:30 (우등 17,000원)</span> · <span class="nw">14:10 (고속 11,600원)</span> · <span class="nw">15:30 (우등 17,000원)</span> · <span class="nw">16:40 (우등 17,000원)</span> · <span class="nw">18:30 (우등 17,000원)</span> · <span class="nw">20:10 (우등 17,000원)</span></td><td class="cell"><span class="nw">10회</span></td><td class="cell">진주고속버스터미널 출발 · 10회 · 약 2시간 10분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">서대구</span></td><td class="cell">11,600~17,000원</td><td class="cell">약 2시간 10분</td><td class="cell"><span class="nw">07:10 (고속 11,600원)</span> · <span class="nw">08:30 (우등 17,000원)</span> · <span class="nw">09:30 (우등 17,000원)</span> · <span class="nw">10:30 (우등 17,000원)</span> · <span class="nw">12:30 (우등 17,000원)</span> · <span class="nw">14:10 (고속 11,600원)</span> · <span class="nw">15:30 (우등 17,000원)</span> · <span class="nw">16:40 (우등 17,000원)</span> · <span class="nw">18:30 (우등 17,000원)</span> · <span class="nw">20:10 (우등 17,000원)</span></td><td class="cell"><span class="nw">10회</span></td><td class="cell">진주고속버스터미널 출발 · 10회 · 약 2시간 10분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">광주(유·스퀘어)</span></td><td class="cell">19,300~25,000원</td><td class="cell">약 2시간</td><td class="cell"><span class="nw">07:30 (우등 19,300원)</span> · <span class="nw">09:00 (우등 19,300원)</span> · <span class="nw">10:50 (프리미엄 25,000원)</span> · <span class="nw">12:20 (우등 19,300원)</span> · <span class="nw">14:10 (우등 19,300원)</span> · <span class="nw">15:40 (우등 19,300원)</span> · <span class="nw">17:30 (프리미엄 25,000원)</span> · <span class="nw">20:30 (우등 19,300원)</span></td><td class="cell"><span class="nw">8회</span></td><td class="cell">진주고속버스터미널 출발 · 8회 · 약 2시간 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">광주운암</span></td><td class="cell">17,700~23,000원</td><td class="cell">약 2시간</td><td class="cell"><span class="nw">07:30 (우등 17,700원)</span> · <span class="nw">09:00 (우등 17,700원)</span> · <span class="nw">10:50 (프리미엄 23,000원)</span> · <span class="nw">12:20 (우등 17,700원)</span> · <span class="nw">14:10 (우등 17,700원)</span> · <span class="nw">15:40 (우등 17,700원)</span> · <span class="nw">17:30 (프리미엄 23,000원)</span> · <span class="nw">20:30 (우등 17,700원)</span></td><td class="cell"><span class="nw">8회</span></td><td class="cell">진주고속버스터미널 출발 · 8회 · 약 2시간 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+</tbody></table></div>
+<h2>진주시외버스터미널 출발 시외·고속버스 11개 노선</h2>
+<p class="note">부산(사상·동래)·창원·마산·통영·거제·김해·김해공항·울산·대전·대구·서울남부·전주·순천·광양 등 시외 노선이 이 터미널에서 출발합니다.</p>
+<p class="desc">진주시외버스터미널 — 진주시 남강로 712 (장대동) · 1688-0841</p>
+<p class="meta">시외 11</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>행선지</th><th>요금</th><th>소요</th><th>출발 시각</th><th>편수</th><th>비고</th></tr></thead><tbody>
+<tr><td class="cell"><span class="nw">부산서부(사상)</span></td><td class="cell">10,000~13,100원</td><td class="cell">약 1시간 38분</td><td class="cell"><span class="nw">05:50 (우등 13,100원)</span> · <span class="nw">06:20 (우등 13,100원)</span> · <span class="nw">06:50 (일반 10,000원)</span> · <span class="nw">07:20 (우등 13,100원)</span> · <span class="nw">07:40 (일반 10,000원)</span> · <span class="nw">08:20 (우등 13,100원)</span> · <span class="nw">08:40 (일반 10,000원)</span> · <span class="nw">09:14 (일반 10,000원)</span> · <span class="nw">09:22 (일반 10,000원)</span> · <span class="nw">09:40 (우등 13,100원)</span> · <span class="nw">10:00 (일반 10,000원)</span> · <span class="nw">10:50 (일반 10,000원)</span> · <span class="nw">11:20 (우등 13,100원)</span> · <span class="nw">11:30 (우등 13,100원)</span> · <span class="nw">12:00 (일반 10,000원)</span> · <span class="nw">12:30 (우등 13,100원)</span> · <span class="nw">13:00 (우등 13,100원)</span> · <span class="nw">13:20 (일반 10,000원)</span> · <span class="nw">13:44 (일반 10,000원)</span> · <span class="nw">14:05 (일반 10,000원)</span> · <span class="nw">14:12 (일반 10,000원)</span> · <span class="nw">14:30 (일반 10,000원)</span> · <span class="nw">14:50 (우등 13,100원)</span> · <span class="nw">15:10 (일반 10,000원)</span> · <span class="nw">15:30 (일반 10,000원)</span> · <span class="nw">16:30 (우등 13,100원)</span> · <span class="nw">16:50 (일반 10,000원)</span> · <span class="nw">17:10 (일반 10,000원)</span> · <span class="nw">17:40 (일반 10,000원)</span> · <span class="nw">18:10 (우등 13,100원)</span> · <span class="nw">18:30 (일반 10,000원)</span> · <span class="nw">18:50 (일반 10,000원)</span> · <span class="nw">19:10 (일반 10,000원)</span> · <span class="nw">19:30 (일반 10,000원)</span> · <span class="nw">19:50 (우등 13,100원)</span> · <span class="nw">20:20 (일반 10,000원)</span> · <span class="nw">21:00 (일반 10,000원)</span> · <span class="nw">22:00 (심야 12,000원)</span></td><td class="cell"><span class="nw">38회</span></td><td class="cell">진주시외버스터미널 출발 · 38회 · 약 1시간 38분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">부산동래(노포)</span></td><td class="cell">10,100~13,100원</td><td class="cell">약 1시간 59분</td><td class="cell"><span class="nw">06:00 (우등 13,100원)</span> · <span class="nw">06:25 (우등 13,100원)</span> · <span class="nw">06:55 (우등 13,100원)</span> · <span class="nw">07:25 (우등 13,100원)</span> · <span class="nw">07:55 (우등 13,100원)</span> · <span class="nw">08:25 (일반 10,100원)</span> · <span class="nw">09:00 (우등 13,100원)</span> · <span class="nw">09:30 (우등 13,100원)</span> · <span class="nw">10:00 (우등 13,100원)</span> · <span class="nw">10:30 (우등 13,100원)</span> · <span class="nw">11:00 (우등 13,100원)</span> · <span class="nw">11:30 (우등 13,100원)</span> · <span class="nw">12:00 (우등 13,100원)</span> · <span class="nw">12:25 (일반 10,100원)</span> · <span class="nw">12:50 (우등 13,100원)</span> · <span class="nw">13:15 (우등 13,100원)</span> · <span class="nw">13:40 (우등 13,100원)</span> · <span class="nw">14:00 (우등 13,100원)</span> · <span class="nw">14:30 (일반 10,100원)</span> · <span class="nw">15:10 (우등 13,100원)</span> · <span class="nw">15:40 (우등 13,100원)</span> · <span class="nw">16:00 (우등 13,100원)</span> · <span class="nw">16:30 (우등 13,100원)</span> · <span class="nw">17:00 (우등 13,100원)</span> · <span class="nw">17:30 (일반 10,100원)</span> · <span class="nw">18:00 (우등 13,100원)</span> · <span class="nw">18:30 (우등 13,100원)</span> · <span class="nw">19:00 (우등 13,100원)</span> · <span class="nw">19:30 (우등 13,100원)</span> · <span class="nw">20:00 (우등 13,100원)</span> · <span class="nw">20:30 (일반 10,100원)</span></td><td class="cell"><span class="nw">31회</span></td><td class="cell">진주시외버스터미널 출발 · 31회 · 약 1시간 59분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">김해공항</span></td><td class="cell">9,700~12,600원</td><td class="cell">약 1시간 34분</td><td class="cell"><span class="nw">07:20 (우등 12,600원)</span> · <span class="nw">09:22 (일반 9,700원)</span> · <span class="nw">11:20 (우등 12,600원)</span> · <span class="nw">14:50 (우등 12,600원)</span> · <span class="nw">18:10 (우등 12,600원)</span></td><td class="cell"><span class="nw">5회</span></td><td class="cell">진주시외버스터미널 출발 · 5회 · 약 1시간 34분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">울산</span></td><td class="cell">18,900원</td><td class="cell">약 2시간 20~40분</td><td class="cell"><span class="nw">06:40 (우등 18,900원)</span> · <span class="nw">07:30 (우등 18,900원)</span> · <span class="nw">08:20 (우등 18,900원)</span> · <span class="nw">09:20 (우등 18,900원)</span> · <span class="nw">10:10 (우등 18,900원)</span> · <span class="nw">11:00 (우등 18,900원)</span> · <span class="nw">12:00 (우등 18,900원)</span> · <span class="nw">13:00 (우등 18,900원)</span> · <span class="nw">13:50 (우등 18,900원)</span> · <span class="nw">14:40 (우등 18,900원)</span> · <span class="nw">15:30 (우등 18,900원)</span> · <span class="nw">16:20 (우등 18,900원)</span> · <span class="nw">17:20 (우등 18,900원)</span> · <span class="nw">18:20 (우등 18,900원)</span> · <span class="nw">19:10 (우등 18,900원)</span> · <span class="nw">20:00 (우등 18,900원)</span></td><td class="cell"><span class="nw">16회</span></td><td class="cell">진주시외버스터미널 출발 · 16회 · 약 2시간 20~40분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">대전</span></td><td class="cell">21,100~27,800원</td><td class="cell">약 2시간 10~25분</td><td class="cell"><span class="nw">07:00 (프리미엄 27,400원)</span> · <span class="nw">09:00 (프리미엄 27,800원)</span> · <span class="nw">13:30 (프리미엄 27,800원)</span> · <span class="nw">15:30 (우등 21,100원)</span> · <span class="nw">17:00 (프리미엄 27,400원)</span> · <span class="nw">20:00 (프리미엄 27,800원)</span></td><td class="cell"><span class="nw">6회</span></td><td class="cell">진주시외버스터미널 출발 · 6회 · 약 2시간 10~25분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">대구서부</span></td><td class="cell">15,900원</td><td class="cell">약 1시간 55분</td><td class="cell"><span class="nw">06:30 (우등 15,900원)</span> · <span class="nw">07:30 (우등 15,900원)</span> · <span class="nw">09:00 (우등 15,900원)</span> · <span class="nw">10:20 (우등 15,900원)</span> · <span class="nw">12:10 (우등 15,900원)</span> · <span class="nw">14:40 (우등 15,900원)</span> · <span class="nw">16:40 (우등 15,900원)</span> · <span class="nw">18:10 (우등 15,900원)</span></td><td class="cell"><span class="nw">8회</span></td><td class="cell">진주시외버스터미널 출발 · 8회 · 약 1시간 55분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">서울남부</span></td><td class="cell">27,700~44,000원</td><td class="cell">약 4시간 17분</td><td class="cell"><span class="nw">04:40 (우등 36,100원)</span> · <span class="nw">05:00 (우등 36,100원)</span> · <span class="nw">05:30 (프리미엄 44,000원)</span> · <span class="nw">06:00 (우등 36,100원)</span> · <span class="nw">06:30 (프리미엄 44,000원)</span> · <span class="nw">07:00 (우등 36,100원)</span> · <span class="nw">07:30 (우등 36,100원)</span> · <span class="nw">08:00 (프리미엄 44,000원)</span> · <span class="nw">08:30 (우등 36,100원)</span> · <span class="nw">09:00 (프리미엄 44,000원)</span> · <span class="nw">09:30 (우등 36,100원)</span> · <span class="nw">10:00 (프리미엄 44,000원)</span> · <span class="nw">10:40 (우등 36,100원)</span> · <span class="nw">11:20 (일반 27,700원)</span> · <span class="nw">12:00 (프리미엄 44,000원)</span> · <span class="nw">12:40 (우등 36,100원)</span> · <span class="nw">13:20 (우등 36,100원)</span> · <span class="nw">14:00 (프리미엄 44,000원)</span> · <span class="nw">14:40 (우등 36,100원)</span> · <span class="nw">15:20 (프리미엄 44,000원)</span> · <span class="nw">16:00 (우등 36,100원)</span> · <span class="nw">16:40 (프리미엄 44,000원)</span> · <span class="nw">17:20 (우등 36,100원)</span> · <span class="nw">18:00 (프리미엄 44,000원)</span> · <span class="nw">19:00 (우등 36,100원)</span> · <span class="nw">20:00 (프리미엄 44,000원)</span> · <span class="nw">22:10 (심야우등 43,300원)</span></td><td class="cell"><span class="nw">27회</span></td><td class="cell">진주시외버스터미널 출발 · 27회 · 약 4시간 17분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">순천</span></td><td class="cell">8,900~11,600원</td><td class="cell">약 1시간 25~33분</td><td class="cell"><span class="nw">07:00 (우등 11,600원)</span> · <span class="nw">11:55 (일반 8,900원)</span> · <span class="nw">13:20 (우등 11,600원)</span> · <span class="nw">16:50 (일반 8,900원)</span> · <span class="nw">17:50 (우등 11,600원)</span></td><td class="cell"><span class="nw">5회</span></td><td class="cell">진주시외버스터미널 출발 · 5회 · 약 1시간 25~33분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">거제(고현)</span></td><td class="cell">9,400원</td><td class="cell">약 1시간 14분</td><td class="cell"><span class="nw">06:50 (일반 9,400원)</span> · <span class="nw">07:05 (일반 15,000원)</span> · <span class="nw">08:20 (일반 9,400원)</span> · <span class="nw">09:40 (일반 9,400원)</span> · <span class="nw">11:10 (일반 9,400원)</span> · <span class="nw">12:40 (일반 9,400원)</span> · <span class="nw">14:10 (일반 9,400원)</span> · <span class="nw">15:40 (일반 9,400원)</span> · <span class="nw">17:10 (일반 9,400원)</span> · <span class="nw">18:30 (일반 9,400원)</span> · <span class="nw">20:00 (일반 9,400원)</span></td><td class="cell"><span class="nw">11회</span></td><td class="cell">진주시외버스터미널 출발 · 11회 · 약 1시간 14분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">통영</span></td><td class="cell">7,800~10,400원</td><td class="cell">약 1시간 3분</td><td class="cell"><span class="nw">06:40 (일반 7,800원)</span> · <span class="nw">07:05 (일반 10,400원)</span> · <span class="nw">07:40 (일반 7,800원)</span> · <span class="nw">09:00 (일반 7,800원)</span> · <span class="nw">10:00 (일반 7,800원)</span> · <span class="nw">10:50 (일반 7,800원)</span> · <span class="nw">11:50 (일반 7,800원)</span> · <span class="nw">13:10 (일반 7,800원)</span> · <span class="nw">14:10 (일반 7,800원)</span> · <span class="nw">15:00 (일반 7,800원)</span> · <span class="nw">16:00 (일반 7,800원)</span> · <span class="nw">17:20 (일반 7,800원)</span> · <span class="nw">17:40 (일반 10,400원)</span> · <span class="nw">18:20 (일반 7,800원)</span> · <span class="nw">19:10 (일반 7,800원)</span> · <span class="nw">20:10 (일반 7,800원)</span></td><td class="cell"><span class="nw">16회</span></td><td class="cell">진주시외버스터미널 출발 · 16회 · 약 1시간 3분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+<tr><td class="cell"><span class="nw">김해</span></td><td class="cell">9,000~11,700원</td><td class="cell">약 1시간 29~40분</td><td class="cell"><span class="nw">07:00 (우등 11,700원)</span> · <span class="nw">08:00 (우등 11,700원)</span> · <span class="nw">08:50 (일반 9,000원)</span> · <span class="nw">09:40 (우등 11,700원)</span> · <span class="nw">10:40 (일반 9,000원)</span> · <span class="nw">11:40 (일반 9,000원)</span> · <span class="nw">12:30 (우등 11,700원)</span> · <span class="nw">13:30 (우등 11,700원)</span> · <span class="nw">14:30 (일반 9,000원)</span> · <span class="nw">16:20 (일반 9,000원)</span> · <span class="nw">17:10 (일반 9,000원)</span> · <span class="nw">18:00 (우등 11,700원)</span> · <span class="nw">18:40 (우등 11,700원)</span> · <span class="nw">19:40 (일반 9,000원)</span> · <span class="nw">21:00 (일반 9,000원)</span></td><td class="cell"><span class="nw">15회</span></td><td class="cell">진주시외버스터미널 출발 · 15회 · 약 1시간 29~40분 · 요금은 시각 옆 표기(2026.12 확인)</td></tr>
+</tbody></table></div>
+<h2>기차역 3곳</h2>
+<p class="note">코레일 시간표 2026-11-01 기준 · 평일 기준 · 승차 전 코레일에서 확인</p>
+<ul class="list">
+<li>
+<p class="nm">진주역</p>
+<p class="meta">경전선 — KTX·KTX-산천 · ITX-새마을 · ITX-마음 · 새마을 · 무궁화 · 진주시 개양로 116(강남동)</p>
+<p class="desc">서울·수서 방면 KTX-산천이 하루 10편 안팎(서울 3시간 20~42분, 일반실 52,700원·KTX 45,900원대), 동대구 방면 KTX·ITX·무궁화가 하루 20편 넘게 섭니다(동대구 1시간 36분~2시간 30분, 9,700~15,500원). 순천·목포 방면 무궁화·새마을은 하루 4편입니다. 평일 첫차 06:10 서울행 KTX-산천, 막차 21:42 동대구행 무궁화. 시간표는 2026년 11월 1일 기준 코레일 시간표를 옮긴 참고값이니 승차 전 코레일에서 확인하세요.</p>
+</li>
+<li>
+<p class="nm">완사역</p>
+<p class="meta">경전선 · 경남 하동군 북천면·진주 방면 경전선</p>
+<p class="desc">진주에서 순천 방면으로 두 번째 역. 무궁화호 일부만 서므로 시간표 확인이 필요합니다.</p>
+</li>
+<li>
+<p class="nm">진주 시외·고속버스터미널 정류장</p>
+<p class="meta">시내버스 연계 · 진주시 남강로 712</p>
+<p class="desc">터미널 앞 정류장에서 시내버스로 진주성·중앙시장·진주역 방면으로 이동할 수 있습니다.</p>
+</li>
+</ul>
+</div></main>
+<footer><div class="wrap">
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/jinju/">🏠 진주 생활정보</a></li><li><a href="https://seosan-info.github.io/jinju/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/jinju/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/jinju/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/jinju/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/jinju/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/jinju/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/jinju/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/jinju/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/jinju/guide/bus/">🚌 버스노선표</a></li><li><a href="https://seosan-info.github.io/jinju/guide/dong/">🏘️ 동·읍·면별 45곳</a></li>
+</ul>
+<p class="fine">진주 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
+</div></footer>
+</body>
+</html>
