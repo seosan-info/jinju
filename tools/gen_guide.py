@@ -270,6 +270,7 @@ G_LABEL = OrderedDict(
         ("fit_golf", "골프·스크린골프"),
         ("fit_martial", "태권도·무예"),
         ("fit_billiard", "당구장"),
+        ("fit_ball", "구기·풋살"),
         ("park_play", "근린공원·놀이터"),
         ("park_kids", "키즈카페·실내놀이터"),
         ("park_season", "계절 운영"),
@@ -1751,17 +1752,33 @@ def _routes_sections(bus):
         lst = [x for x in routes if isinstance(x, dict)]
         if lst:
             rows = []
+            notime = []
+            srcs = []
             for r in lst:
                 dirs = r.get("dirs")
                 dir_txt = " / ".join(str(d) for d in dirs) if isinstance(dirs, list) else (dirs or "")
                 first, last = r.get("first"), r.get("last")
                 if first and last and first != last:
                     span = f'<span class="nw">{esc(first)}~{esc(last)}</span>'
+                elif first or last:
+                    span = f'<span class="nw">{esc(first or last)}</span>'
                 else:
-                    span = f'<span class="nw">{esc(first or last or "")}</span>'
+                    # 첫차·막차 시각이 확인되지 않은 노선 — 빈 칸 대신 확인 경로를 적는다
+                    span = '<span class="nw">실시간 도착 확인</span>'
+                    notime.append(str(r.get("no") or ""))
                 rows.append([f'<span class="nw">{esc(r.get("no"))}</span>', esc(dir_txt), span])
+                if r.get("src"):
+                    srcs.append([str(r.get("no") or ""), str(r.get("src"))])
             kinds = {r.get("tp") for r in lst if r.get("tp")}
             note = "첫차·막차는 기점 출발 기준입니다. 출발 시각은 교통 상황에 따라 달라질 수 있습니다."
+            if srcs:
+                by_src = OrderedDict()
+                for no, src in srcs:
+                    by_src.setdefault(src, []).append(no)
+                note += " " + " · ".join(
+                    f"{'·'.join(nos)}번 첫차·막차는 {src} 기준" for src, nos in by_src.items()) + "."
+            if notime:
+                note += " 운행 시각이 공개되지 않은 노선(" + "·".join(notime) + "번)은 지도 앱의 실시간 도착정보로 확인하세요."
             if len(kinds) == 1:
                 note = f"전 노선 {next(iter(kinds))}입니다. " + note
             secs.append((f"시내버스 노선 {fmt(len(lst))}개", note,
