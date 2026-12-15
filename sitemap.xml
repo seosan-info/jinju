@@ -4,6 +4,10 @@
     <loc>https://seosan-info.github.io/jinju/</loc>
   </url>
   <url>
+    <loc>https://seosan-info.github.io/jinju/special.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://seosan-info.github.io/jinju/guide/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
@@ -222,11 +226,5 @@
   <url>
     <loc>https://seosan-info.github.io/jinju/guide/dong/yugok-dong/</loc>
     <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://seosan-info.github.io/jinju/special.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
   </url>
 </urlset>
