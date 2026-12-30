@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seosan-info.github.io/jinju/sitemap.xml
+Sitemap: https://today-local.com/jinju/sitemap.xml
